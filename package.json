@@ -16,7 +16,7 @@
     "@angular/ssr": "~19.2.0",
     "@apollo/client": "^3.13.8",
     "apollo-angular": "^10.0.3",
-    "express": "^4.21.2",
+    "express": "^4.22.1",
     "graphql": "^16.11.0",
     "marked": "^15.0.11",
     "rxjs": "~7.8.0",

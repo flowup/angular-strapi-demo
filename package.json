@@ -13,7 +13,7 @@
     "@angular/platform-browser-dynamic": "~19.2.0",
     "@angular/platform-server": "~19.2.0",
     "@angular/router": "~19.2.0",
-    "@angular/ssr": "~19.2.0",
+    "@angular/ssr": "~19.2.25",
     "@apollo/client": "^3.13.8",
     "apollo-angular": "^10.0.3",
     "express": "^4.21.2",
